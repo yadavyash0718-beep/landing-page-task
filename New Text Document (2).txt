@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova Landing Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">TechNova</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Build Your Future With Us</h1>
+    <p>Innovative solutions for modern businesses.</p>
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>⚡ Fast</h3>
+        <p>High performance and quick loading experience.</p>
+    </div>
+
+    <div class="card">
+        <h3>🔒 Secure</h3>
+        <p>Your data stays safe with advanced security.</p>
+    </div>
+
+    <div class="card">
+        <h3>📱 Responsive</h3>
+        <p>Works perfectly on mobile, tablet, and desktop.</p>
+    </div>
+
+    <div class="card">
+        <h3>🚀 Growth</h3>
+        <p>Helping businesses grow with modern technology.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 TechNova | Home | About | Contact</p>
+</footer>
+
+</body>
+</html>
